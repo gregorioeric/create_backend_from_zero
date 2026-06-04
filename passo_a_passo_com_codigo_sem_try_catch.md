@@ -911,11 +911,11 @@ import validateCliente from "../middlewares/clienteMiddleware.js";
 
 const router = Router();
 
-router.get("/",       (req, res) => clientesController.showClientes(req, res));
-router.get("/:id",    (req, res) => clientesController.getClienteById(req, res));
-router.post("/",      validateCliente, (req, res) => clientesController.createCliente(req, res));
-router.put("/:id",    validateCliente, (req, res) => clientesController.updateCliente(req, res));
-router.delete("/:id", (req, res) => clientesController.deleteCliente(req, res));
+router.get("/",       clientesController.showClientes);
+router.get("/:id",    clientesController.getClienteById);
+router.post("/",      validateCliente, clientesController.createCliente);
+router.put("/:id",    validateCliente, clientesController.updateCliente);
+router.delete("/:id", clientesController.deleteCliente);
 
 export default router;
 ```
@@ -928,11 +928,11 @@ import validateCategoria from "../middlewares/categoriaMiddleware.js";
 
 const router = Router();
 
-router.get("/",       (req, res) => categoriasController.showCategorias(req, res));
-router.get("/:id",    (req, res) => categoriasController.getCategoriaById(req, res));
-router.post("/",      validateCategoria, (req, res) => categoriasController.createCategoria(req, res));
-router.put("/:id",    validateCategoria, (req, res) => categoriasController.updateCategoria(req, res));
-router.delete("/:id", (req, res) => categoriasController.deleteCategoria(req, res));
+router.get("/",       categoriasController.showCategorias);
+router.get("/:id",    categoriasController.getCategoriaById);
+router.post("/",      validateCategoria, categoriasController.createCategoria);
+router.put("/:id",    validateCategoria, categoriasController.updateCategoria);
+router.delete("/:id", categoriasController.deleteCategoria);
 
 export default router;
 ```
@@ -945,11 +945,11 @@ import validateEditora from "../middlewares/editoraMiddleware.js";
 
 const router = Router();
 
-router.get("/",       (req, res) => editorasController.showEditoras(req, res));
-router.get("/:id",    (req, res) => editorasController.getEditoraById(req, res));
-router.post("/",      validateEditora, (req, res) => editorasController.createEditora(req, res));
-router.put("/:id",    validateEditora, (req, res) => editorasController.updateEditora(req, res));
-router.delete("/:id", (req, res) => editorasController.deleteEditora(req, res));
+router.get("/",       editorasController.showEditoras);
+router.get("/:id",    editorasController.getEditoraById);
+router.post("/",      validateEditora, editorasController.createEditora);
+router.put("/:id",    validateEditora, editorasController.updateEditora);
+router.delete("/:id", editorasController.deleteEditora);
 
 export default router;
 ```
@@ -962,11 +962,11 @@ import validateLivro from "../middlewares/livroMiddleware.js";
 
 const router = Router();
 
-router.get("/",       (req, res) => livrosController.showLivros(req, res));
-router.get("/:id",    (req, res) => livrosController.getLivroById(req, res));
-router.post("/",      validateLivro, (req, res) => livrosController.createLivro(req, res));
-router.put("/:id",    validateLivro, (req, res) => livrosController.updateLivro(req, res));
-router.delete("/:id", (req, res) => livrosController.deleteLivro(req, res));
+router.get("/",       livrosController.showLivros);
+router.get("/:id",    livrosController.getLivroById);
+router.post("/",      validateLivro, livrosController.createLivro);
+router.put("/:id",    validateLivro, livrosController.updateLivro);
+router.delete("/:id", livrosController.deleteLivro);
 
 export default router;
 ```
@@ -979,11 +979,11 @@ import validateCompra from "../middlewares/compraMiddleware.js";
 
 const router = Router();
 
-router.get("/",       (req, res) => comprasController.showCompras(req, res));
-router.get("/:id",    (req, res) => comprasController.getCompraById(req, res));
-router.post("/",      validateCompra, (req, res) => comprasController.createCompra(req, res));
-router.put("/:id",    validateCompra, (req, res) => comprasController.updateCompra(req, res));
-router.delete("/:id", (req, res) => comprasController.deleteCompra(req, res));
+router.get("/",       comprasController.showCompras);
+router.get("/:id",    comprasController.getCompraById);
+router.post("/",      validateCompra, comprasController.createCompra);
+router.put("/:id",    validateCompra, comprasController.updateCompra);
+router.delete("/:id", comprasController.deleteCompra);
 
 export default router;
 ```
